@@ -1,0 +1,151 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html" />
+<title>Simd Library Release Notes (2026)</title>
+</head>
+<body> <center><table width=1024><tr><td>
+<a id="HOME"><a>
+<center>
+<img width="200" height="100" src="logo.png">
+<h1>Simd Library Release Notes (2026).</h1>
+<a href="index.html">Home</a> |
+<a href="2026.html">Release Notes</a> | 
+<a href="download.html">Download</a> | 
+<a href="help/index.html">Documentation</a> | 
+<a href="http://github.com/ermig1979/Simd/issues">Issues</a> | 
+<a href="http://github.com/ermig1979/Simd" target="_top">GitHub</a> 
+</center>
+<hr/> 
+</td></tr><tr><td>
+
+<center>
+ <a href="2026.html">2026</a> |
+ <a href="2025.html">2025</a> |
+ <a href="2024.html">2024</a> |
+ <a href="2023.html">2023</a> |
+ <a href="2022.html">2022</a> |
+ <a href="2021.html">2021</a> |
+ <a href="2020.html">2020</a> |
+ <a href="2019.html">2019</a> |
+ <a href="2018.html">2018</a> |
+ <a href="2017.html">2017</a> |
+ <a href="2016.html">2016</a> |
+ <a href="2015.html">2015</a> |
+ <a href="2014.html">2014</a> |
+ <a href="2013.html">2013</a>
+</center>
+
+<a href="#HOME">Home</a>
+<hr/>
+<h3 id="R158">February 2, 2026 (version 6.2.158)</h3> 
+<h4>Algorithms</h4>
+<h5>Improving</h5>
+<ul>
+ <li>AMX-BF16 optimizations of class SynetConvolution16bNhwcGemmV1.</li>
+</ul>
+
+<a href="#HOME">Home</a>
+<hr/>
+<h3 id="R157">January 2, 2026 (version 6.2.157)</h3> 
+<h4>Algorithms</h4>
+<h5>New features</h5>
+<ul>
+ <li>Function Simd::Resize for Simd::Frame.</li>
+ <li>Base implementation of function DrawLine.</li>
+ <li>Base implementation of function DrawRectangle.</li>
+ <li>Base implementation of function FontInit.</li>
+ <li>Base implementation of function FontResize.</li>
+ <li>Base implementation of function FontHeight.</li>
+ <li>Base implementation of function FontMeasure.</li>
+ <li>Base implementation of function FontDraw.</li>
+</ul>
+<h5>Improving</h5>
+<ul>
+ <li>Base implementation, AMX-BF16 optimizations of class SynetConvolution16bNhwcGemmV1.</li>
+ <li>AVX-512BW optimizations of function SynetPoolingMax32f (case of SynetPoolingMax32f2DNhwcSolid2x2).</li>
+ <li>AVX-512BW optimizations of function SynetMergedConvolution32f (InputConvolution1x1).</li>
+ <li>AVX-512BW optimizations of function SynetMergedConvolution32f (DepthwiseConvolution_k3p1d1s1w6).</li>
+ <li>Simd::DrawLine uses SimdDrawLine instead its own implementation.</li>
+ <li>Simd::DrawRectangle uses SimdDrawRectangle instead its own implementation.</li>
+ <li>Simd::Font uses functions SimdFontInit, SimdFontResize, SimdFontHeight, SimdFontMeasure, SimdFontDraw instead of its own implementation.</li>
+</ul>
+
+<h4>Python wrapper</h4>
+<h5>New features</h5>
+<ul>
+ <li>Function Simd.ResizeFrame.</li>
+ <li>Function Simd.ResizedFrame.</li>
+ <li>Yuv444p member to Simd.FrameFormat enumeration.</li>
+ <li>Method Simd.ImageFrame.Save.</li>
+ <li>Method Simd.ImageFrame.Load.</li>
+ <li>Function Simd.Lib.StretchGray2x2.</li>
+ <li>Function Simd.StretchGray2x2.</li>
+ <li>Function Simd.Lib.BgraToYuv444p.</li>
+ <li>Function Simd.Lib.Yuv444pToRgb.</li>
+ <li>Function Simd.Lib.ReduceGray2x2.</li>
+ <li>Function Simd.ReduceGray2x2.</li>
+ <li>Function Simd.Lib.BgrToYuv444p.</li>
+ <li>Function Simd.Lib.BgraToYuv444p.</li>
+ <li>Function Simd.Lib.Yuv444pToBgr.</li>
+ <li>Function Simd.Lib.Yuv444pToRgba.</li>
+ <li>Function Simd.Lib.DrawLine.</li>
+ <li>Method Simd.Image.DrawLine.</li>
+ <li>Function Simd.Lib.DrawRectangle.</li>
+ <li>Method Simd.Image.DrawRectangle.</li>
+ <li>Function Simd.Lib.FontInit.</li>
+ <li>Function Simd.Lib.FontResize.</li>
+ <li>Function Simd.Lib.FontHeight.</li>
+ <li>Function Simd.Lib.FontMeasure.</li>
+ <li>Function Simd.Lib.FontDraw.</li>
+ <li>Class Simd.TextFont.</li>
+ <li>Method Simd.Image.DrawFilledRectangle.</li>
+</ul>
+<h5>Improving</h5>
+<ul>
+ <li>Support of Simd.FrameFormat.Yuv444p in method Simd.ImageFrame.Recreate.</li>
+ <li>Support of Simd.FrameFormat.Yuv444p in method Simd.ImageFrame.Convert.</li>
+</ul>
+<h5>Bug fixing</h5>
+<ul>
+ <li>Error in method Simd.Frame.Convert.</li>
+</ul>
+<h5>Renaming</h5>
+<ul>
+ <li>Function Simd.Resize to Simd.ResizeImage.</li>
+ <li>Function Simd.Resized to Simd.ResizedImage.</li>
+</ul>
+
+<h4>Test framework</h4>
+<h5>New features</h5>
+<ul>
+ <li>Tests for verifying functionality of function DrawLine.</li>
+ <li>Tests for verifying functionality of function DrawRectangle.</li>
+</ul>
+<h5>Bug fixing</h5>
+<ul>
+ <li>Error in method Test::PerformanceMeasurerStorage::Clear.</li>
+</ul>
+
+<a href="#HOME">Home</a> 
+<hr/> 
+
+<center>
+ <a href="2026.html">2026</a> |
+ <a href="2025.html">2025</a> |
+ <a href="2024.html">2024</a> |
+ <a href="2023.html">2023</a> |
+ <a href="2022.html">2022</a> |
+ <a href="2021.html">2021</a> |
+ <a href="2020.html">2020</a> |
+ <a href="2019.html">2019</a> |
+ <a href="2018.html">2018</a> |
+ <a href="2017.html">2017</a> |
+ <a href="2016.html">2016</a> |
+ <a href="2015.html">2015</a> |
+ <a href="2014.html">2014</a> |
+ <a href="2013.html">2013</a>
+</center>
+
+<hr/> 
+
+</td> </tr> </table> </center> </body> </html>
